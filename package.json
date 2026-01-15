@@ -1,0 +1,12 @@
+{
+  "name": "simple-nodejs-app",
+  "version": "1.0.0",
+  "description": "A dead simple Node.js app with a /hello endpoint",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
